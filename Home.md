@@ -1,6 +1,7 @@
 Welcome to the OpenFingerboardPark wiki!
+# How to contribute
 
-# Dovetail connectors
+# Dowel pins
 Most units have grooves on the side for dowel pins. This way all units can be arranged in any direction  
 
 # Components
@@ -10,12 +11,14 @@ Base Normal 80 * 80 * 80
 Base Low  80 * 80 * 40
 ## Quarterpipe
 ## Kickers
+* 1 unit
+* 2 units
 ## Box
 ## Grindrial
 ## Stairs
 ## Street Style
-Bench
-Statue
-Plantbox
+* Bench
+* Statue
+* Plantbox
 
 
