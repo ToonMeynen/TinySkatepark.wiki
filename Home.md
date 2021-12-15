@@ -1,6 +1,7 @@
 Welcome to the OpenFingerboardPark wiki!
+intro TODO
 # How to contribute
-
+TODO
 # Dowel pins
 Most units have grooves on the side for dowel pins. This way all units can be arranged in any direction  
 
